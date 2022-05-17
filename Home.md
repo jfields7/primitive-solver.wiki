@@ -1,0 +1,1 @@
+This wiki includes the documentation for PrimitiveSolver, a library for solving the conserved-to-primitive inversion problem in general relativistic magnetohydrodynamics (GRMHD).
